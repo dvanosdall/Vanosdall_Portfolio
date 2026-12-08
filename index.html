@@ -89,17 +89,22 @@
         <section class="projects-section bg-light" id="projects">
             <div class="container px-4 px-lg-5">
                 <!-- Featured Project Row-->
-                <div class="row gx-0 mb-4 mb-lg-5 align-items-center bordered-div">
-                    <div class="col-xl-8 col-lg-7"><a href="assets/img/UrbanHeatToolkit.png" target="_blank"><img class="img-fluid mb-3 mb-lg-0" src="assets/img/UrbanHeatToolkitBO.png" alt="Omaha Urban Heat Mitigation Decision-Support Toolkit" /></a></div>
-                    <div class="col-xl-4 col-lg-5">
-                        <div class="featured-text text-left text-lg-left">
-                            <h4>Omaha Urban Heat Mitigation Decision-Support Toolkit</h4>
-                            <p class="text-black-50 mb-2">Extreme urban heat poses significant public health and infrastructure challenges across Omaha and Douglas County, Nebraska, where surface temperatures, tree canopy, impervious surfaces, and vulnerable populations vary widely by neighborhood. To help municipal planners, urban foresters, and climate resilience coordinators translate spatial data into targeted action, this project developed an interactive Multi-Criteria Decision Analysis (MCDA) web toolkit.</p>
-                            <p class="text-black-50 mb-2">Using a Python ETL pipeline and a PostgreSQL/PostGIS database, five public datasets (USGS Landsat 9 Land Surface Temperature, USDA Tree Canopy Cover, NLCD imperviousness, U.S. Census ACS demographics, and local DOGIS layers) are standardized and served through a FastAPI backend to a React, Redux, and Kepler.gl dashboard. Users can dynamically adjust criterion weights, inspect neighborhood vulnerability and intervention recommendations, compare affected populations, and export scenario GeoJSON results through an accessible interface.</p>
-                            <p class="text-black-50 mb-0">Explore the <a href="https://github.com/dvanosdall/GEOG_778" target="_blank">GitHub repository</a> and <a href="https://github.com/dvanosdall/GEOG_778/blob/main/docs/executive-summary.md" target="_blank">executive summary</a>.</p>
+                <div class="row gx-0 bg-black bordered-div">
+                    <div class="col-lg-6 d-flex align-items-center"><a href="assets/img/UrbanHeatToolkit.png" target="_blank"><img class="img-fluid mb-3 mb-lg-0" src="assets/img/UrbanHeatToolkitBO.png" alt="Omaha Urban Heat Mitigation Decision-Support Toolkit" /></a></div>
+                    <div class="col-lg-6">
+                        <div class="bg-black text-left h-100 project">
+                            <div class="d-flex h-100">
+                                <div class="project-text w-100 my-auto text-left text-lg-left">
+                                    <h4 class="text-white">Omaha Urban Heat Mitigation Decision-Support Toolkit</h4>
+                                    <p class="text-white-50 mb-0">Extreme urban heat poses significant public health and infrastructure challenges across Omaha and Douglas County, Nebraska, where surface temperatures, tree canopy, impervious surfaces, and vulnerable populations vary widely by neighborhood. To help municipal planners, urban foresters, and climate resilience coordinators translate spatial data into targeted action, this project developed an interactive Multi-Criteria Decision Analysis (MCDA) web toolkit.</p>
+                                    <p class="text-white-50 mb-0">Using a Python ETL pipeline and a PostgreSQL/PostGIS database, five public datasets (USGS Landsat 9 Land Surface Temperature, USDA Tree Canopy Cover, NLCD imperviousness, U.S. Census ACS demographics, and local DOGIS layers) are standardized and served through a FastAPI backend to a React, Redux, and Kepler.gl dashboard. Users can dynamically adjust criterion weights, inspect neighborhood vulnerability and intervention recommendations, compare affected populations, and export scenario GeoJSON results through an accessible interface.</p>
+                                    <p class="text-white-50 mb-0">Explore the <a href="https://github.com/dvanosdall/GEOG_778" target="_blank">GitHub repository</a> and <a href="https://github.com/dvanosdall/GEOG_778/blob/main/docs/executive-summary.md" target="_blank">executive summary</a>.</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
+                <br />
                 <!-- Project Zero Row-->
                 <div class="row gx-0 bg-black bordered-div">
                     <div class="col-lg-6 d-flex align-items-center"><a href="assets/img/LiverpoolColor.png" target="_blank"><img class="img-fluid" src="assets/img/LiverpoolBW.png" alt="Liverpool FC Styled Tileset" /></a></div>
